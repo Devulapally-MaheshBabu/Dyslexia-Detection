@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+*.pkl
+*.zip
+*.xlsx
+.env
